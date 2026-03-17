@@ -1,0 +1,33 @@
+Hashir Rehman,admin1010@gmail.com,barca00,paid
+Ahmad,manager1@gmail.com,ahmad00,unpaid
+,,,
+,,,
+,,,
+Lionel Messi,messi@gmail.com,messi00,paid
+Cristiano Ronaldo,ronaldo@gmail.com,cr700,paid
+Neymar,neymar@gmail.com,prince00,unpaid
+Roberto Carlos,roberto@mail.com,carlos00,paid
+Luka Modric,modric@gmail.com,modric00,unpaid
+Kroos,kroos@gmail.com,kross00,unpaid
+De Bruyne,deburyne@gamil.com,bruyne00,paid
+Van Dijk,vandijk@gmail.com,dijk00,paid
+Ashraf Hakimi,hakimi@gamil.com,hakimi00,paid
+Miltiao,miltiao@gmail.com,miltiao00,paid
+Martinez,martinez@gmail.com,martinez10,paid
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+Aftab,aftab00@gmail.com,aftab00,
+Muqeeth,muqeet1212@gmail.com,00990099,
