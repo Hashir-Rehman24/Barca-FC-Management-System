@@ -1,0 +1,13 @@
+# Prerequisites
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+
+# IDE / OS files
+.vscode/
+.vs/
+*.suo
+*.user
