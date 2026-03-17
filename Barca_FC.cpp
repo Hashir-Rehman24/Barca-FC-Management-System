@@ -1,3 +1,6 @@
+//Barca FC
+
+
 #include <iostream>
 #include <Windows.h>
 #include <conio.h>
@@ -8,30 +11,40 @@ using namespace std;
 
 
 
-void clearScreen();
-void printTitle();
-void printSubMenu(string subMenu);
-string mainMenu();
-string adminMenu();
-void financialDues(int finance[], string name[],string paidAndUnpaidSalary[], int &newPlayerIdx, int &index);
-void meetingTime(string meetingTiming[]);
-void addManager(string name[], string Ids[],string password[],int finance[],string paidAndUnpaidSalary[], int &index);
-void changePassword(string password[],int &index, string &previousPass);
-string managerMenu();
-void addNewPlayer( int newIdx, string name[], string Ids[], string password[]);
-void removePlayer(int &index, int &arraySize,int &newPlayerIdx, string Ids[],string name[],string password[], string playerPosition[], int pac[], int shoot[], int pass[], int dribling[], int defence[],int physice[],string paidAndUnpaidSalary[]);
-void setPlayerStats(int &index, int &newPlayerIdx, string name[], string playerPosition[], int pac[], int shoot[], int pass[], int dribling[], int defence[],int physice[]);
-void showOverallStats(int &index, int &newPlayerIdx,string name[], string playerPosition[], int pac[], int shoot[], int pass[], int dribling[], int defence[],int physice[]);
-bool nameValidation( int newIdx, string name[]);
-bool idValidation(int newIdx, string Ids[]);
+void clearScreen(); //clear screen
+void printTitle(); // print title
+void printSubMenu(string subMenu); // print submenu
+string mainMenu(); // take input for menu
+string adminMenu(); // take input for admin menu
+void financialDues(int finance[], string name[],string paidAndUnpaidSalary[], int &newPlayerIdx, int &index); // shows financial dues
+void meetingTime(string meetingTiming[]); // set meeting timings
+void addManager(string name[], string Ids[],string password[],int finance[],string paidAndUnpaidSalary[], int &index); // add new manager: max is 2
+void changePassword(string password[],int &index, string &previousPass); // use to update passwords
+string managerMenu();  // take input for manager menu
+void addNewPlayer( int newIdx, string name[], string Ids[], string password[]); // use to add new player in team
+void removePlayer(int &index, int &arraySize,int &newPlayerIdx, string Ids[],string name[],string password[], string playerPosition[], int pac[], int shoot[], int pass[], int dribling[], int defence[],int physice[],string paidAndUnpaidSalary[]); // use to remove player
+void setPlayerStats(int &index, int &newPlayerIdx, string name[], string playerPosition[], int pac[], int shoot[], int pass[], int dribling[], int defence[],int physice[]); // use to set player stats
+void showOverallStats(int &index, int &newPlayerIdx,string name[], string playerPosition[], int pac[], int shoot[], int pass[], int dribling[], int defence[],int physice[]); // to display overall stats
+bool nameValidation( int newIdx, string name[]); // cheak name in validation
+bool idValidation(int newIdx, string Ids[]); // id validation must have @ and .
 
-bool cheakNameInArray(bool nameValidity, int newIdx, string name[]);
-string playerMenu(int &index,string name[]);
-void playerstats(int &index, string name[], string playerPosition[], int pac[], int shoot[], int pass[], int dribling[], int defence[],int physice[]);
-char UserSignUP( int newIdx, string name[], string Ids[], string password[]);
-string userMenu();
-void showMatchTiming();
+bool cheakNameInArray(bool nameValidity, int newIdx, string name[]); // cheak name in array
+string playerMenu(int &index,string name[]);  // take input from player menu
+void playerstats(int &index, string name[], string playerPosition[], int pac[], int shoot[], int pass[], int dribling[], int defence[],int physice[]); // only prints player stat
+char UserSignUP( int newIdx, string name[], string Ids[], string password[]); // sign up and sign in function
+string userMenu(); // take input from user menu
+void showMatchTiming(); // displays match timings
 
+//File handling Funtions
+
+bool loadStatsFromFile(int pac[], int shoot[], int pass[], int dribling[], int defence[], int physice[], int finance[],string playerPosition[], int &newPlayerIdx);
+bool loadVariablesFromFile(int &maxManager, int &idxCount, int &UidxCount,int &currentPidx, int &index,int &newPlayerIdx,int &newUserIdx,int &funds,string &notices,string meatingTiming[]);
+bool storeStatsFromFile(int pac[], int shoot[], int pass[], int dribling[], int defence[], int physice[], int finance[],string playerPosition[], int &newPlayerIdx);
+bool loadMainInfoFromFile(string name[], string Ids[], string password[],string paidAndUnpaid[],int &NewPlayerIdx);
+bool storeVariablesToFile(int &maxManager, int &idxCount, int &UidxCount,int &currentPidx, int &index,int &newPlayerIdx,int &newUserIdx,int &funds,string &notices,string meatingTiming[]);
+bool storeMainInfoToFile(string name[], string Ids[], string password[],string paidAndUnpaid[],int &NewPlayerIdx);
+
+string getdataOfComa(string record, int field); // use to seperate coma from file as comma separated file
 
 HANDLE h = GetStdHandle(STD_OUTPUT_HANDLE);
 
